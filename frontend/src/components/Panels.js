@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { X } from "lucide-react";
-import { CHAPTER_META, CONTENT, INDEX_ROWS, VOICE_SAYINGS } from "../content";
+import { CHAPTER_META, CONTENT, INDEX_ROWS } from "../content";
 
 const itemV = {
   hidden: { opacity: 0, y: 16 },
@@ -200,7 +200,7 @@ function HeadlightsBody({ d }) {
               animate={{ opacity: 1, x: 0 }}
               transition={{ delay: 0.15 + i * 0.35, duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
             >
-              <div className="beam-idea-num">{beam === "low" ? `LOW · IDEA 0${i + 1}` : `HIGH · IDEA 0${i + 1}`}</div>
+              <div className="beam-idea-num">{beam === "low" ? `LOW · GOAL 0${i + 1}` : `HIGH · GOAL 0${i + 1}`}</div>
               <div className="beam-idea-title">{idea.t}</div>
               <div className="beam-idea-line">{idea.l}</div>
             </motion.div>
@@ -242,7 +242,7 @@ function SatNavBody({ d }) {
   );
 }
 
-const INDEX_META = { num: "00", title: "Index", tag: "WHAT THE DOTS COVER · VOICE · CONTROLS" };
+const INDEX_META = { num: "00", title: "Index", tag: "WHAT THE DOTS COVER · CONTROLS" };
 
 function IndexBody({ openPanel }) {
   return (
@@ -267,18 +267,8 @@ function IndexBody({ openPanel }) {
           <span className="index-hint">{r.hint}</span>
         </motion.button>
       ))}
-      <motion.div className="index-sec" custom={9} variants={itemV} initial="hidden" animate="show">
-        VOICE COMMANDS
-      </motion.div>
-      {VOICE_SAYINGS.map((v, i) => (
-        <motion.div className="voice-row" key={i} custom={10 + i} variants={itemV} initial="hidden" animate="show">
-          <span className="voice-saying">{v.saying}</span>
-          <span className="voice-opens">{v.opens}</span>
-        </motion.div>
-      ))}
-      <motion.p className="ch-note" custom={17} variants={itemV} initial="hidden" animate="show">
-        The mic works in Chrome and Edge. Everything on this page also works by click and tap — drag to rotate, scroll
-        to zoom, tap a red dot.
+      <motion.p className="ch-note" custom={9} variants={itemV} initial="hidden" animate="show">
+        Drag to rotate, scroll to zoom, tap a red dot. Prefer a plain page? The simple version has the same story.
       </motion.p>
     </>
   );

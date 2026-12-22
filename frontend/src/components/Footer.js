@@ -70,16 +70,10 @@ export default function FooterZone() {
           </div>
 
           <div>
-            <div className="footer-h">HOW THIS WAS MADE</div>
-            <span className="wispr-badge" data-testid="wispr-badge">
-              <span className="bars" aria-hidden="true">
-                <i />
-                <i />
-                <i />
-                <i />
-              </span>
-              BUILT BY VOICE WITH WISPR FLOW
-            </span>
+            <div className="footer-h">THE SIMPLE VERSION</div>
+            <a className="footer-link" data-testid="footer-simple" href={PROFILE.simpleSite}>
+              Same story, no garage ↗
+            </a>
           </div>
         </div>
 

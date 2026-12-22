@@ -1,7 +1,8 @@
 import React, { useEffect, useState } from "react";
 import { AnimatePresence, motion, useMotionValue, useSpring } from "framer-motion";
 import { useProgress } from "@react-three/drei";
-import { ChevronDown, List, Mic, Power, Volume2, VolumeX } from "lucide-react";
+import { ArrowUpRight, ChevronDown, List, Power, Volume2, VolumeX } from "lucide-react";
+import { PROFILE } from "../content";
 
 export function LoadingGate({ failed, phase, onStarted }) {
   const { progress, active } = useProgress();
@@ -134,9 +135,8 @@ export function TitleBlock({ phase, openPanel }) {
   );
 }
 
-export function Hud({ phase, idleOn, onToggleIdle, onScrollDown, micSupported, listening, caption, onMic }) {
+export function Hud({ phase, idleOn, onToggleIdle, onScrollDown }) {
   const on = phase === "on";
-  const showHint = on && micSupported && !listening && !caption;
   return (
     <div className="hud" style={{ justifyContent: "flex-end" }}>
       <div className="hud-bottom">
@@ -154,29 +154,15 @@ export function Hud({ phase, idleOn, onToggleIdle, onScrollDown, micSupported, l
           </span>
         </button>
         <div className="ctrl-stack">
-          {caption && (
-            <div className={`caption-strip ${listening ? "listening" : ""}`} data-testid="voice-caption">
-              <span className="cap-dot" />
-              <span className="cap-text">{caption}</span>
-            </div>
-          )}
-          {showHint && (
-            <div className="voice-hint" data-testid="voice-hint">
-              GIVE IT A TRY — SAY “START THE ENGINE”
-            </div>
-          )}
           <div className="ctrl-row">
-            {micSupported && (
-              <button
-                className={`mic-pill clickable ${listening ? "listening" : ""}`}
-                data-testid="mic-btn"
-                onClick={onMic}
-                aria-label={listening ? "Stop listening" : "Start voice command"}
-              >
-                <Mic size={13} />
-                {listening ? "LISTENING" : "VOICE"}
-              </button>
-            )}
+            <a
+              className="simple-link clickable"
+              data-testid="simple-link"
+              href={PROFILE.simpleSite}
+            >
+              SIMPLE VERSION
+              <ArrowUpRight size={13} />
+            </a>
             <button
               className={`idle-toggle clickable ${idleOn ? "on" : ""}`}
               data-testid="idle-toggle"

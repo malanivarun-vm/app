@@ -8,6 +8,7 @@ export const PROFILE = {
   email: "malanivarun@gmail.com",
   linkedin: "https://www.linkedin.com/in/malanivarun",
   linkedinLabel: "linkedin.com/in/malanivarun",
+  simpleSite: "https://my-portfolio-varun-malani.vercel.app/",
 };
 
 export const CHAPTER_META = {
@@ -16,7 +17,7 @@ export const CHAPTER_META = {
   fuel: { num: "03", title: "The Fuel Tank", tag: "OCTANE · WHAT DRIVES ME" },
   suspension: { num: "04", title: "The Suspension", tag: "ADAPTABILITY · DAMPING THE BUMPS" },
   cockpit: { num: "05", title: "The Cockpit", tag: "THE DRIVER'S VIEW · PROJECTS AS CONTROLS" },
-  headlights: { num: "06", title: "The Headlights", tag: "GROWTH IDEAS · WISPR FLOW IN INDIA" },
+  headlights: { num: "06", title: "The Headlights", tag: "WHERE I AM AIMING · NEAR AND FAR" },
   satnav: { num: "07", title: "The Sat Nav", tag: "ROUTE PLANNED · WHERE NEXT" },
 };
 
@@ -76,7 +77,7 @@ export const CONTENT = {
         pos: "TYRE 04 · REAR RIGHT",
         name: "Smartstaff",
         role: "Customer Success → Central Ops → Program → Product Manager · Bangalore",
-        years: "2021 – Present",
+        years: "2021 – 2026",
         line: "35 B2B clients implemented, 3 major wins worth 60% of subscription revenue, ₹50 Cr payouts at 99% accuracy, margin from -6% to +3% — then product: 85% adoption and 30% faster go-lives.",
       },
     ],
@@ -209,66 +210,66 @@ export const CONTENT = {
   },
 
   headlights: {
-    lede: "Growth ideas for Wispr Flow in India. Flip between low beam and high beam — each flip lights up the ideas one by one.",
+    lede: "Low beam lights the next stretch of road. High beam lights the road far ahead. Flip between them to see my near goals and my long-term ones.",
     low: [
       {
-        t: "Start with senior citizens",
-        l: "The cohort that struggles most with typing is the most comfortable speaking. Make Flow simple and easy for them, with affordable plans so they get hooked.",
+        t: "Own a product end to end",
+        l: "Join a team as the PM who owns a product surface from discovery to adoption. Not only the roadmap, but whether people actually use what ships.",
       },
       {
-        t: "Meet them on WhatsApp and Facebook",
-        l: "Integrate with the apps this cohort already lives in, so a few early adopters spread it through word-of-mouth.",
+        t: "Ship AI that people can trust",
+        l: "Put AI into real workflows where a wrong answer costs something. Design the review step and the handoff, not only the model call.",
       },
       {
-        t: "Hindi and English first, then Hinglish",
-        l: "The majority of India speaks Hindi, English, or the Hinglish mix — nail those before anything else.",
+        t: "Fix the first mile",
+        l: "Onboarding, setup and handoff flows decide whether a product gets adopted or quietly bypassed. That is the work I go looking for.",
       },
       {
-        t: "Then regional languages",
-        l: "Flow already covers some; improve where necessary, and launch so typing is no longer the bottleneck for India.",
+        t: "Keep building on the side",
+        l: "Keep shipping my own tools. Each build teaches me something a spec cannot.",
       },
     ],
     high: [
       {
-        t: "The default way India types",
-        l: "Real-time translation: dictate in one language, it types in another — bridging regions and ethnicities.",
+        t: "Products that run the boring parts",
+        l: "Take the repetitive operations work off people. Payouts, compliance and coordination are jobs I did by hand for years, and software should carry them.",
       },
       {
-        t: "A voice for small business",
-        l: 'Talk to your data and generate invoices by speaking: "Generate an invoice for this person, of this amount — this is the item I\'ve supplied." An agent captures it all, and the conversation happens through Wispr Flow.',
+        t: "Software for how India really works",
+        l: "Small and medium businesses run on WhatsApp, phone calls and spreadsheets. I want to build for that reality instead of asking them to change.",
       },
       {
-        t: "Jarvis, fronted by Wispr Flow",
-        l: "An assistant living on your system, driven by voice commands through Flow — applications across design, prototyping and manufacturing, and in IT and AI where people already prompt by voice.",
+        t: "Lead product at a 0 to 1 company",
+        l: "A founding PM or head of product role, where exploration and experiments are part of the job and not the exception.",
       },
     ],
   },
 
   satnav: {
-    destination: "Voice-first products that fit existing behaviour",
+    destination: "A PM role building AI-native products",
     route: [
       ["Mechanical engineering", "BE, Mechanical · VTU Bangalore · 2010 – 2014"],
       ["Techno-commercial engineer", "Saint-Gobain Performance Plastics · 2014 – 2016"],
       ["Pricing & market strategy", "Mazda Motor Europe + MBA&E, HTW Berlin · 2016 – 2019"],
-      ["Customer success → ops → program → product", "Smartstaff, Bangalore · 2021 – 2025"],
-      ["Voice-first, AI-native building", "Independent · now"],
+      ["Customer success → ops → program → product", "Smartstaff, Bangalore · 2021 – 2026"],
+      ["AI-native building", "Independent · now"],
     ],
-    whyTitle: "Why Wispr",
+    whyTitle: "What I am looking for",
     whyBeats: [
       {
-        num: "W-01",
-        t: "The bottleneck, gone",
-        l: "Typing carried a mental load: phrasing it in the mind, putting it into words, then rethinking and polishing until it sounded formal. Drafting emails and messages ate real mental bandwidth — Wispr removed that.",
+        num: "L-01",
+        t: "A product people depend on",
+        l: "Real users with a real daily problem, where adoption is the score that counts.",
       },
       {
-        num: "W-02",
-        t: "Speaking is the new normal",
-        l: "Thoughts flow freely now: texting friends, talking to AI agents, writing email. Anything that needed typing for medium- to long messages runs through Wispr Flow — and with dirty hands it is easier to talk it out and still get things done than to wait to wash up.",
+        num: "L-02",
+        t: "A team that experiments",
+        l: "Engineers, designers and PMs who ship in short loops and learn from what users actually do.",
       },
       {
-        num: "W-03",
-        t: "Novel, then natural",
-        l: "It has unblocked a hundred small issues. It seemed very novel at first; now it feels so natural I cannot imagine my day without it.",
+        num: "L-03",
+        t: "Room to own the whole thing",
+        l: "A stage where one PM can own a whole surface end to end. Bangalore or remote.",
       },
     ],
   },
@@ -302,15 +303,7 @@ export const INDEX_ROWS = [
   { num: "03", chapter: "fuel", name: "The Fuel Tank", hint: "What drives me: autonomy, teams, learning fast, cars and F1" },
   { num: "04", chapter: "suspension", name: "The Suspension", hint: "Three moments where I changed the setup" },
   { num: "05", chapter: "cockpit", name: "The Cockpit", hint: "Projects as controls: Events OS, Vitae, Remi, Andiamo + the switch panel" },
-  { num: "06", chapter: "headlights", name: "The Headlights", hint: "Growth ideas for Wispr Flow in India — low beam and high beam" },
-  { num: "07", chapter: "satnav", name: "The Sat Nav", hint: "Where I'm headed next, and why Wispr" },
+  { num: "06", chapter: "headlights", name: "The Headlights", hint: "Where I am aiming: near goals on low beam, long-term goals on high beam" },
+  { num: "07", chapter: "satnav", name: "The Sat Nav", hint: "Where I am headed next, and what I am looking for" },
 ];
 
-export const VOICE_SAYINGS = [
-  { saying: "“Start the engine”", opens: "ignition, then The Engine" },
-  { saying: "“Turn on the headlights”", opens: "The Headlights" },
-  { saying: "“Show me the cockpit”", opens: "The Cockpit" },
-  { saying: "“Let's see what drives you”", opens: "The Fuel Tank" },
-  { saying: "“What's the suspension like?”", opens: "The Suspension" },
-  { saying: "“Where are we going?”", opens: "The Sat Nav" },
-];
